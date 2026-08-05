@@ -426,13 +426,22 @@ if mode == "Live Webcam":
     webrtc_streamer(
 
         key="hand-gesture-recognition",
+
         mode=WebRtcMode.SENDRECV,
+
+        rtc_configuration={
+            "iceServers": [
+                {
+                    "urls": ["stun:stun.l.google.com:19302"]
+                }
+            ]
+        },
 
         video_processor_factory=GestureProcessor,
 
         media_stream_constraints={
-            "video":True,
-            "audio":False
+            "video": True,
+            "audio": False
         },
 
         async_processing=True
@@ -441,33 +450,6 @@ if mode == "Live Webcam":
 
     st.markdown("---")
 
-    st.markdown("### Supported Gestures")
-
-    col1, col2, col3, col4 = st.columns(4)
-
-    with col1:
-        st.metric("👍", "Like")
-        st.metric("👎", "Dislike")
-        st.metric("✊", "Fist")
-        st.metric("✋", "Palm")
-
-    with col2:
-        st.metric("✌️", "Peace")
-        st.metric("👌", "OK")
-        st.metric("🤘", "Rock")
-        st.metric("📞", "Call")
-
-    with col3:
-        st.metric("1️⃣", "One")
-        st.metric("3️⃣", "Three")
-        st.metric("4️⃣", "Four")
-        st.metric("🙌", "Two Up")
-
-    with col4:
-        st.metric("🛑", "Stop")
-        st.metric("🔇", "Mute")
-        st.metric("✋", "Stop Inverted")
-        st.metric("❌", "No Gesture")
 # ==========================================================
 # ABOUT PROJECT
 # ==========================================================
