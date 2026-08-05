@@ -1,4 +1,6 @@
 streamlit==1.45.1
+streamlit-webrtc==0.62.4
+av==13.1.0
 opencv-python-headless==4.10.0.84
 mediapipe==0.10.21
 tensorflow==2.19.0
@@ -6,5 +8,3 @@ numpy==1.26.4
 pandas==2.2.3
 scikit-learn==1.6.1
 joblib==1.4.2
-streamlit-webrtc==0.62.4
-av==14.4.0
