@@ -1,0 +1,10 @@
+tensorflow
+mediapipe
+streamlit
+opencv-python
+scikit-learn
+pandas
+numpy
+matplotlib
+seaborn
+joblib
