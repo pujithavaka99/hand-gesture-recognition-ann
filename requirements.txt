@@ -1,10 +1,10 @@
-tensorflow
-mediapipe
 streamlit
-opencv-python
-scikit-learn
-pandas
+streamlit-webrtc
+opencv-python-headless
+mediapipe
+tensorflow
 numpy
-matplotlib
-seaborn
+pandas
+scikit-learn
 joblib
+av
