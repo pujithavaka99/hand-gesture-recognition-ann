@@ -425,28 +425,43 @@ if mode == "Live Webcam":
 
     webrtc_streamer(
 
-        key="hand-gesture-recognition",
+    key="hand-gesture-recognition",
 
-        mode=WebRtcMode.SENDRECV,
+    mode=WebRtcMode.SENDRECV,
 
-        rtc_configuration={
-            "iceServers": [
-                {
-                    "urls": ["stun:stun.l.google.com:19302"]
-                }
-            ]
-        },
+    rtc_configuration={
+        "iceServers": [
+            {
+                "urls": [
+                    "stun:stun.l.google.com:19302"
+                ]
+            },
+            {
+                "urls": [
+                    "turn:openrelay.metered.ca:80"
+                ],
+                "username": "openrelayproject",
+                "credential": "openrelayproject"
+            }
+        ]
+    },
 
-        video_processor_factory=GestureProcessor,
+    video_processor_factory=GestureProcessor,
 
-        media_stream_constraints={
-            "video": True,
-            "audio": False
-        },
+    media_stream_constraints={
+        "video": True,
+        "audio": False
+    },
 
-        async_processing=True
+    async_processing=True,
 
-    )
+    video_html_attrs={
+        "autoPlay": True,
+        "playsInline": True,
+        "muted": True,
+    }
+
+)
 
     st.markdown("---")
 
