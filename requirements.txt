@@ -1,9 +1,10 @@
+
 streamlit
 streamlit-webrtc
-opencv-python-headless
-mediapipe==0.10.14
+opencv-contrib-python==4.11.0.86
+mediapipe==0.10.21
 tensorflow==2.19.0
-numpy
+numpy==1.26.4
 pandas
 scikit-learn
 joblib
